@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="assets/banner.jpg" alt="InverseCrown Banner" width="100%" />
+</div>
+
+<div align="center">
 
 # InverseCrown GKI
 
