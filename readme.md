@@ -6,10 +6,6 @@
 
 **A custom GKI kernel based on `5.10-android12-9`, crafted for reliability, responsiveness, and clean OPlus driver integration.**
 
-[![Kernel Base](https://shields.io)](https://github.com/MillenniumOSS/android_kernel_common_millennium_android12-5.10/tree/chihiro-main)
-[![Compiler](https://shields.io)](https://googlesource.com)
-[![Variant](https://shields.io)]()
-
 </div>
 
 ---
