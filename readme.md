@@ -20,7 +20,7 @@
 - **Toolchain:** Built with **AOSP Clang 12.0.5** & **Thin LTO** enabled for optimal KMI stability and performance
 - **Root Status:** Pure **Vanilla** (Ready for AnyKernel3, APatch, KernelSU LKM, or Magisk)
 
-### 🧩 Backported OPlus Drivers
+### Backported OPlus Drivers
 - **OPlus Nandswap** — Enhanced storage-backed swap memory management
 - **OPlus Hybridswap** — Intelligent memory compression and swap balancing
 - **OPlus Sched Assist** — Priority-aware task scheduling for smoother UI and responsiveness
@@ -29,7 +29,7 @@
 
 ---
 
-## 💬 Small Q&A
+## Small Q&A
 
 <details open>
 <summary><b>Q: Is there a standalone source repo for this?</b></summary>
