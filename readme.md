@@ -64,6 +64,6 @@ Full credit and appreciation go strictly to the upstream maintainers whose work 
 
 <div align="center">
 
-Built with dedication by **[@TheGrayInMyFeathers](https://t.me)**
+Built with dedication by **[@TheGrayInMyFeathers](https://t.me/thegrayinmyfeathers)**
 
 </div>
