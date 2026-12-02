@@ -34,7 +34,8 @@
 <details open>
 <summary><b>Q: Is there a standalone source repo for this?</b></summary>
 <br>
-No, as I didn't fork a new tree. Both base kernel sources—along with the exact branches used—are publicly linked below. Only the Releases repository is hosted here.
+Yes. Check here on this repository:
+[Source Kernel](https://github.com/ValentineSCLAIR/kernel_android12-5.10/tree/crown-main) (`crown-main` branch)
 </details>
 
 <details open>
