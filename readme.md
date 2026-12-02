@@ -34,8 +34,7 @@
 <details open>
 <summary><b>Q: Is there a standalone source repo for this?</b></summary>
 <br>
-Yes. Check here on this repository:
-[Source Kernel](https://github.com/ValentineSCLAIR/kernel_android12-5.10/tree/crown-main) (`crown-main` branch)
+Yes. Check here on this repository: https://github.com/ValentineSCLAIR/kernel_android12-5.10/tree/crown-main
 </details>
 
 <details open>
